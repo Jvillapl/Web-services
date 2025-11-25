@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Diseño de sitios web profesionales y modernos para negocios. Aumenta tus ventas y confianza con una página web rápida y optimizada. Cotiza hoy mismo.">
+    <meta name="keywords" content="diseño web, paginas web, sitios web, costa rica, desarrollo web, landing pages, negocios">
+    <meta name="author" content="Jose Villaplana">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nexus Web | Sitios Web Profesionales para Crecer">
+    <meta property="og:description" content="Diseño de sitios web profesionales y modernos para negocios. Aumenta tus ventas y confianza con una página web rápida y optimizada.">
+    <meta property="og:image" content="https://placehold.co/1200x630/1D4ED8/FFFFFF?text=Nexus+Web">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Nexus Web | Sitios Web Profesionales para Crecer">
+    <meta property="twitter:description" content="Diseño de sitios web profesionales y modernos para negocios. Aumenta tus ventas y confianza con una página web rápida y optimizada.">
+    <meta property="twitter:image" content="https://placehold.co/1200x630/1D4ED8/FFFFFF?text=Nexus+Web">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
+
+    <title>Nexus Web | Sitios Web Profesionales para Crecer</title>
+    <!-- Carga de Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración para usar la fuente Inter y el color de acento -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nexus-primary': '#1D4ED8', // Un azul vibrante
+                        'nexus-light': '#EFF6FF',  // Fondo muy claro para contraste
+                        'nexus-dark': '#0F172A',   // Texto oscuro
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Importar fuente Inter (opcional, pero mejora la consistencia) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+    </style>
+</head>
+<body class="font-sans text-nexus-dark bg-white">
+
+    <!-- Variable de JavaScript para el número de WhatsApp -->
+    <script>
+        const whatsappNumber = "+50672255624";
+        const whatsappLink = (text) => `https://wa.me/${whatsappNumber.replace(/\+/g, '')}?text=${encodeURIComponent(text)}`;
+    </script>
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <span class="text-2xl font-extrabold text-nexus-primary">Nexus Web</span>
+                </div>
+                <!-- CTA en el Navbar (Visible en Desktop) -->
+                <div class="hidden md:block">
+                    <a href="#"
+                       onclick="window.open(whatsappLink('Hola, quisiera solicitar una cotización para un sitio web.'), '_blank')"
+                       class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-full shadow-sm text-white bg-nexus-primary hover:bg-blue-700 transition duration-300">
+                        Solicitar cotización
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO - General, universal y fuerte (TEXTO PERSONAL AGREGADO) -->
+    <section class="py-16 md:py-24 bg-nexus-light">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-nexus-dark leading-tight mb-2">
+                Sitios web profesionales para negocios que quieren crecer
+            </h1>
+            <p class="text-xl md:text-2xl font-semibold text-nexus-primary mb-6">
+                Trabajo 1:1 contigo, yo construyo tu web personalmente.
+            </p>
+            <p class="mt-4 text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
+                Diseño moderno, rápido y optimizado. Entrego tu página web en 7 días para que tu negocio tenga presencia, confianza y más clientes.
+            </p>
+            <div class="mt-8 flex justify-center">
+                <a href="#"
+                   onclick="window.open(whatsappLink('Hola, quisiera solicitar una cotización para un sitio web.'), '_blank')"
+                   class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-bold rounded-xl shadow-lg text-white bg-nexus-primary hover:bg-blue-700 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-nexus-primary focus:ring-opacity-50">
+                   <!-- Icono de WhatsApp (SVG simple) -->
+                   <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12.04 2c-5.54 0-10 4.48-10 10 0 1.76.47 3.45 1.37 4.95l-1.42 5.05 5.22-1.37c1.47.8 3.14 1.25 4.83 1.25 5.52 0 10-4.48 10-10 0-5.52-4.48-10-10-10zm4.27 12.3c-.22.61-.53.69-.74.72-.18.03-.38.07-.63.03-.3-.04-.63-.12-.96-.28-1.55-.74-2.58-2.31-2.92-2.78-.34-.47-.28-.73-.28-.73s-.18-.26-.13-.37c.05-.12.18-.32.28-.46.1-.14.22-.32.32-.46.14-.2.27-.12.37-.12.11 0 .21-.01.29-.01.08 0 .23-.05.47.53.24.58.42 1.27.42 1.27s.11.23.01.42c-.09.19-.18.28-.31.42-.14.14-.29.28-.42.42-.13.14-.37.47-.11.96.26.47.88 1.48 1.94 1.83 1.05.34 1.54.33 1.8.33.26 0 .4-.03.55-.18.15-.15.34-.4.49-.66.15-.26.24-.44.4-.53.16-.09.34-.11.53-.01.19.09.95.45.95.45s.2.07.2.14c0 .07 0 .14-.09.28-.09.14-.4.49-.8.71z"/>
+                    </svg>
+                    Solicitar cotización por WhatsApp
+                </a>
+            </div>
+            <p class="mt-4 text-sm text-gray-500">
+                Pago al final. Sin contratos complicados.
+            </p>
+        </div>
+    </section>
+
+    <!-- 2. SECCIÓN - Qué negocios puedo atender -->
+    <section class="py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-nexus-dark mb-4">
+                Para todo tipo de negocios
+            </h2>
+            <p class="text-lg text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                Trabajo con gimnasios, lavacars, clínicas, restaurantes, profesionales independientes y cualquier negocio que necesite una página web moderna y efectiva.
+            </p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-6">
+                <!-- Tarjetas de Nichos -->
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <span class="text-3xl" role="img" aria-label="Gimnasio">🏋️</span>
+                    <p class="mt-2 text-sm font-medium text-nexus-dark">Gimnasios</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <span class="text-3xl" role="img" aria-label="Lavacar">🚗</span>
+                    <p class="mt-2 text-sm font-medium text-nexus-dark">Lavacars</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <span class="text-3xl" role="img" aria-label="Clínica Médica">⚕️</span>
+                    <p class="mt-2 text-sm font-medium text-nexus-dark">Clínicas médicas</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <span class="text-3xl" role="img" aria-label="Restaurante">🍽️</span>
+                    <p class="mt-2 text-sm font-medium text-nexus-dark">Restaurantes</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <span class="text-3xl" role="img" aria-label="Salón de Belleza">💅</span>
+                    <p class="mt-2 text-sm font-medium text-nexus-dark">Salones de belleza</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <span class="text-3xl" role="img" aria-label="Tienda">🛍️</span>
+                    <p class="mt-2 text-sm font-medium text-nexus-dark">Tiendas y emprendimientos</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <span class="text-3xl" role="img" aria-label="Freelancer">💻</span>
+                    <p class="mt-2 text-sm font-medium text-nexus-dark">Profesionales y freelancers</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <span class="text-3xl" role="img" aria-label="Negocio Local">📍</span>
+                    <p class="mt-2 text-sm font-medium text-nexus-dark">Negocios locales en general</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN - Servicios (general, aplica a todos) -->
+    <section class="py-16 md:py-20 bg-nexus-light">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-nexus-dark mb-12">
+                Lo que puedo hacer por tu negocio
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Item de Servicio 1 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-3xl text-nexus-primary">
+                            <!-- Icono de Diseño Web -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1v-3.25m-6.5-5.5a2.25 2.25 0 014.5 0v3a2.25 2.25 0 01-4.5 0v-3z"></path></svg>
+                        </span>
+                        <p class="text-lg font-semibold">Páginas web modernas, rápidas y optimizadas para celular</p>
+                    </div>
+                </div>
+                <!-- Item de Servicio 2 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-3xl text-nexus-primary">
+                            <!-- Icono de Landing Page -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        </span>
+                        <p class="text-lg font-semibold">Landing pages para promociones o servicios</p>
+                    </div>
+                </div>
+                <!-- Item de Servicio 3 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-3xl text-nexus-primary">
+                            <!-- Icono de Información -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </span>
+                        <p class="text-lg font-semibold">Secciones de servicios, horarios y ubicación</p>
+                    </div>
+                </div>
+                <!-- Item de Servicio 4 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-3xl text-nexus-primary">
+                            <!-- Icono de WhatsApp -->
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.54 0-10 4.48-10 10 0 1.76.47 3.45 1.37 4.95l-1.42 5.05 5.22-1.37c1.47.8 3.14 1.25 4.83 1.25 5.52 0 10-4.48 10-10 0-5.52-4.48-10-10-10zm4.27 12.3c-.22.61-.53.69-.74.72-.18.03-.38.07-.63.03-.3-.04-.63-.12-.96-.28-1.55-.74-2.58-2.31-2.92-2.78-.34-.47-.28-.73-.28-.73s-.18-.26-.13-.37c.05-.12.18-.32.28-.46.1-.14.22-.32.32-.46.14-.2.27-.12.37-.12.11 0 .21-.01.29-.01.08 0 .23-.05.47.53.24.58.42 1.27.42 1.27s.11.23.01.42c-.09.19-.18.28-.31.42-.14.14-.29.28-.42.42-.13.14-.37.47-.11.96.26.47.88 1.48 1.94 1.83 1.05.34 1.54.33 1.8.33.26 0 .4-.03.55-.18.15-.15.34-.4.49-.66.15-.26.24-.44.4-.53.16-.09.34-.11.53-.01.19.09.95.45.95.45s.2.07.2.14c0 .07 0 .14-.09.28-.09.14-.4.49-.8.71z"/></svg>
+                        </span>
+                        <p class="text-lg font-semibold">Botón de WhatsApp integrado</p>
+                    </div>
+                </div>
+                <!-- Item de Servicio 5 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-3xl text-nexus-primary">
+                            <!-- Icono de Formulario -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </span>
+                        <p class="text-lg font-semibold">Formularios de contacto</p>
+                    </div>
+                </div>
+                <!-- Item de Servicio 6 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-3xl text-nexus-primary">
+                            <!-- Icono de Redes Sociales -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7"></path></svg>
+                        </span>
+                        <p class="text-lg font-semibold">Integración con Instagram y Facebook</p>
+                    </div>
+                </div>
+                <!-- Item de Servicio 7 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-3xl text-nexus-primary">
+                            <!-- Icono de Calendario -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                        </span>
+                        <p class="text-lg font-semibold">Sistemas básicos de reservas o citas</p>
+                    </div>
+                </div>
+                <!-- Item de Servicio 8 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl">
+                    <div class="flex items-center space-x-4">
+                        <span class="text-3xl text-nexus-primary">
+                            <!-- Icono de Optimización -->
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </span>
+                        <p class="text-lg font-semibold">Optimización para aparecer mejor en Google</p>
+                    </div>
+                </div>
+            </div>
+            <p class="text-lg text-center text-gray-600 mt-12 max-w-4xl mx-auto border-t pt-8">
+                Todo diseñado para que tus clientes te encuentren fácil y te escriban rápido.
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. SECCIÓN - Cómo trabajamos -->
+    <section class="py-16 md:py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-nexus-dark mb-12">
+                ¿Cómo trabajamos?
+            </h2>
+
+            <div class="relative">
+                <!-- Contenedor principal para la línea de tiempo. Usamos grid para manejar el layout. -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-y-8 md:gap-x-8">
+
+                    <!-- Lado Izquierdo (Step 1) -->
+                    <div class="md:col-span-1 md:text-right flex md:block justify-start items-start">
+                        <!-- Icono / Círculo del paso -->
+                        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-nexus-primary text-white font-bold text-xl flex-shrink-0 mr-4 md:mr-0 md:ml-auto">1</div>
+                    </div>
+                    <!-- Lado Derecho (Card Step 1) -->
+                    <div class="md:col-span-2 p-6 bg-white border border-nexus-light rounded-xl shadow-lg hover:shadow-xl transition duration-300 mt-[-12px] md:mt-0 ml-16 md:ml-0">
+                        <p class="font-semibold text-lg text-nexus-dark">Paso 1: Información</p>
+                        <p class="text-gray-600 mt-2">Me enviás la información de tu negocio (servicios, horarios, logo, redes).</p>
+                    </div>
+                    
+                    <!-- Simulación de la línea vertical entre 1 y 2 (Solo Desktop) -->
+                    <div class="hidden md:block md:col-span-1 md:col-start-1 h-12 border-l border-gray-300 mx-auto transform translate-x-[24px]"></div>
+                    <div class="hidden md:block md:col-span-2"></div>
+
+
+                    <!-- Lado Izquierdo (Step 2) -->
+                    <div class="md:col-span-1 md:text-right flex md:block justify-start items-start mt-8 md:mt-0">
+                        <!-- Icono / Círculo del paso -->
+                        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-nexus-primary text-white font-bold text-xl flex-shrink-0 mr-4 md:mr-0 md:ml-auto">2</div>
+                    </div>
+                    <!-- Lado Derecho (Card Step 2) -->
+                    <div class="md:col-span-2 p-6 bg-white border border-nexus-light rounded-xl shadow-lg hover:shadow-xl transition duration-300 mt-[-12px] md:mt-0 ml-16 md:ml-0">
+                        <p class="font-semibold text-lg text-nexus-dark">Paso 2: Diseño Inicial</p>
+                        <p class="text-gray-600 mt-2">En 2–3 días te muestro el diseño inicial.</p>
+                    </div>
+
+                    <!-- Simulación de la línea vertical entre 2 y 3 (Solo Desktop) -->
+                    <div class="hidden md:block md:col-span-1 md:col-start-1 h-12 border-l border-gray-300 mx-auto transform translate-x-[24px]"></div>
+                    <div class="hidden md:block md:col-span-2"></div>
+
+
+                    <!-- Lado Izquierdo (Step 3) -->
+                    <div class="md:col-span-1 md:text-right flex md:block justify-start items-start mt-8 md:mt-0">
+                        <!-- Icono / Círculo del paso -->
+                        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-nexus-primary text-white font-bold text-xl flex-shrink-0 mr-4 md:mr-0 md:ml-auto">3</div>
+                    </div>
+                    <!-- Lado Derecho (Card Step 3) -->
+                    <div class="md:col-span-2 p-6 bg-white border border-nexus-light rounded-xl shadow-lg hover:shadow-xl transition duration-300 mt-[-12px] md:mt-0 ml-16 md:ml-0">
+                        <p class="font-semibold text-lg text-nexus-dark">Paso 3: Ajustes y Publicación</p>
+                        <p class="text-gray-600 mt-2">Hacemos ajustes y publico tu web en 7 días.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recuadro Final (Fuera de la estructura de la línea de tiempo para evitar la extensión) -->
+            <div class="text-center mt-12 md:mt-16 p-6 bg-green-50 rounded-xl border border-green-200 shadow-md">
+                <p class="text-xl font-bold text-green-700">Pagás solo cuando esté lista.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECCIÓN - Ejemplos / Portafolio -->
+    <section class="py-16 md:py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-nexus-dark mb-4">
+                Algunos proyectos
+            </h2>
+            <p class="text-lg text-center text-gray-600 mb-12 max-w-3xl mx-auto">
+                Aquí algunos sitios que he desarrollado. Puedo adaptar el estilo y funciones a cualquier tipo de negocio.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Proyecto 1: Lavacar -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/0F172A/FFFFFF?text=Lavacar+Moderno" alt="Captura de pantalla de un sitio web de Lavacar" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-nexus-dark">Lavacar</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Sitio web informativo con enfoque en servicios, horarios y ubicación, ideal para negocios locales.</p>
+                        <a href="https://lavacarr.netlify.app/" target="_blank" rel="noopener noreferrer" class="mt-4 block text-nexus-primary hover:text-blue-700 font-medium text-sm">Ver Proyecto →</a>
+                    </div>
+                </div>
+                <!-- Proyecto 2: Sitio para Clínica / Salud -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/DC2626/FFFFFF?text=Sitio+Cl%C3%ADnica+Salud" alt="Captura de pantalla de un sitio web para clínica médica" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-nexus-dark">Sitio para Clínica / Salud</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Una plataforma para servicios profesionales, información detallada, y posible sistema de citas.</p>
+                        <a href="https://med-inter.netlify.app/" target="_blank" rel="noopener noreferrer" class="mt-4 block text-nexus-primary hover:text-blue-700 font-medium text-sm">Ver Proyecto →</a>
+                    </div>
+                </div>
+                <!-- Proyecto 3: Portafolio React -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:scale-[1.02] transition duration-300">
+                    <img src="https://placehold.co/600x400/4F46E5/FFFFFF?text=Portafolio+React" alt="Captura de pantalla de un portafolio técnico en React" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-nexus-dark">Portafolio React</h3>
+                        <p class="text-gray-600 mt-2 text-sm">Portafolio personal técnico que demuestra dominio en frameworks modernos (React).</p>
+                        <a href="https://portfolio-react-hkbswnj9j-jvillapls-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="mt-4 block text-nexus-primary hover:text-blue-700 font-medium text-sm">Ver Proyecto →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECCIÓN - Precios -->
+    <section class="py-16 md:py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-nexus-dark mb-12">
+                Precios claros y sin enredos
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Plan 1 - Básico (¡Oferta!) -->
+                <div class="p-8 bg-white rounded-xl shadow-2xl border-2 border-transparent transition duration-300 hover:border-nexus-primary">
+                    <h3 class="text-2xl font-bold text-nexus-dark">Plan 1 — Básico (¡Oferta!)</h3>
+                    <p class="text-gray-500 mt-2">Página web informativa</p>
+                    <p class="text-gray-700 mt-4 text-sm">Ideal para negocios que necesitan presencia online, fácil de pagar.</p>
+                    <p class="text-3xl font-extrabold text-green-600 mt-6">Desde: $120–$150</p>
+                    <p class="text-xs text-red-500 mt-1">Precio de lanzamiento limitado. ¡Aproveche!</p>
+                    <a href="#"
+                       onclick="window.open(whatsappLink('Me interesa el Plan Básico de Nexus Web (Desde $120).'), '_blank')"
+                       class="mt-8 block w-full text-center py-3 border border-nexus-primary text-sm font-semibold rounded-full text-nexus-primary hover:bg-nexus-light transition duration-300">
+                        Consultar plan
+                    </a>
+                </div>
+
+                <!-- Plan 2 - Profesional (Destacado) -->
+                <div class="p-8 bg-nexus-primary text-white rounded-xl shadow-2xl transform scale-105 border-4 border-yellow-300">
+                    <h3 class="text-2xl font-bold">Plan 2 — Profesional</h3>
+                    <p class="text-blue-200 mt-2">Página completa con varias secciones y diseño avanzado.</p>
+                    <p class="mt-4 text-sm">El más popular. Perfecto para mostrar servicios a fondo.</p>
+                    <p class="text-3xl font-extrabold mt-6">Desde: $500</p>
+                    <a href="#"
+                       onclick="window.open(whatsappLink('Me interesa el Plan Profesional de Nexus Web (Desde $500).'), '_blank')"
+                       class="mt-8 block w-full text-center py-3 border border-white bg-white text-sm font-semibold rounded-full text-nexus-primary hover:bg-gray-100 transition duration-300 shadow-md">
+                        ¡Solicitar ahora!
+                    </a>
+                </div>
+
+                <!-- Plan 3 - Con Reservas -->
+                <div class="p-8 bg-white rounded-xl shadow-2xl border-2 border-transparent transition duration-300 hover:border-nexus-primary">
+                    <h3 class="text-2xl font-bold text-nexus-dark">Plan 3 — Con Reservas</h3>
+                    <p class="text-gray-500 mt-2">Página con sistema simple de citas o reservas.</p>
+                    <p class="text-gray-700 mt-4 text-sm">Ideal para clínicas, salones o profesionales con agenda.</p>
+                    <p class="text-3xl font-extrabold text-nexus-primary mt-6">Desde: $1.000</p>
+                    <a href="#"
+                       onclick="window.open(whatsappLink('Me interesa el Plan con Reservas de Nexus Web (Desde $1.000).'), '_blank')"
+                       class="mt-8 block w-full text-center py-3 border border-nexus-primary text-sm font-semibold rounded-full text-nexus-primary hover:bg-nexus-light transition duration-300">
+                        Consultar plan
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SECCIÓN - Testimonios -->
+    <section class="py-16 md:py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-nexus-dark mb-12">
+                Lo que dicen de mi trabajo
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Testimonio 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-nexus-primary">
+                    <blockquote class="text-lg italic text-gray-700">
+                        “Súper profesional y rápido. La página quedó exactamente como la necesitábamos.”
+                    </blockquote>
+                    <cite class="mt-4 block font-semibold text-nexus-dark">— Cliente local</cite>
+                </div>
+                <!-- Testimonio 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-nexus-primary">
+                    <blockquote class="text-lg italic text-gray-700">
+                        “Ahora mis clientes me contactan directamente por WhatsApp desde la página. Muy recomendado.”
+                    </blockquote>
+                    <cite class="mt-4 block font-semibold text-nexus-dark">— Negocio independiente</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CTA Final - Universal -->
+    <section class="py-16 md:py-20 bg-nexus-primary">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-4">
+                ¿Quieres una web profesional para tu negocio?
+            </h2>
+            <p class="mt-4 text-xl text-blue-200">
+                Escribime por WhatsApp y te preparo una propuesta en menos de 24 horas.
+            </p>
+            <div class="mt-8 flex justify-center">
+                <a href="#"
+                   onclick="window.open(whatsappLink('Hola, quisiera una propuesta web para mi negocio.'), '_blank')"
+                   class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-bold rounded-xl shadow-lg text-nexus-primary bg-white hover:bg-gray-100 transition duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-white focus:ring-opacity-50">
+                   <!-- Icono de WhatsApp (SVG simple) -->
+                   <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12.04 2c-5.54 0-10 4.48-10 10 0 1.76.47 3.45 1.37 4.95l-1.42 5.05 5.22-1.37c1.47.8 3.14 1.25 4.83 1.25 5.52 0 10-4.48 10-10 0-5.52-4.48-10-10-10zm4.27 12.3c-.22.61-.53.69-.74.72-.18.03-.38.07-.63.03-.3-.04-.63-.12-.96-.28-1.55-.74-2.58-2.31-2.92-2.78-.34-.47-.28-.73-.28-.73s-.18-.26-.13-.37c.05-.12.18-.32.28-.46.1-.14.22-.32.32-.46.14-.2.27-.12.37-.12.11 0 .21-.01.29-.01.08 0 .23-.05.47.53.24.58.42 1.27.42 1.27s.11.23.01.42c-.09.19-.18.28-.31.42-.14.14-.29.28-.42.42-.13.14-.37.47-.11.96.26.47.88 1.48 1.94 1.83 1.05.34 1.54.33 1.8.33.26 0 .4-.03.55-.18.15-.15.34-.4.49-.66.15-.26.24-.44.4-.53.16-.09.34-.11.53-.01.19.09.95.45.95.45s.2.07.2.14c0 .07 0 .14-.09.28-.09.14-.4.49-.8.71z"/>
+                    </svg>
+                    Enviar mensaje
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (NOMBRE PERSONAL AGREGADO) -->
+    <footer class="bg-nexus-dark py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+            <p>&copy; <span id="year"></span> Nexus Web. Todos los derechos reservados.</p>
+            <p class="mt-2 text-sm">Desarrollado con pasión por <strong>Jose Villaplana</strong>.</p>
+            <p class="text-xs mt-4">Contacto: +506 7225 5624</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script para actualizar el año en el footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
